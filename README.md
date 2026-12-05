@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/am/app/tally-retro-lcd-calculator/id6831066941">
+  <a href="https://apps.apple.com/app/id6831066941">
     <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store" height="54">
   </a>
 </p>

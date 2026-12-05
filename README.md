@@ -12,6 +12,12 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.apple.com/am/app/tally-retro-lcd-calculator/id6831066941">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store" height="54">
+  </a>
+</p>
+
+<p align="center">
   <img src="assets/app-light.png" alt="Tally in light mode showing 1536" width="30%">
   <img src="assets/app-dark.png" alt="Tally in dark mode showing 1536" width="30%">
   <img src="assets/widget-large.png" alt="The large Tally widget on the iPhone Home Screen showing 1536" width="30%">

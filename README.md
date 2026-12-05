@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://apps.apple.com/app/id6831066941?itscg=30200&itsct=apps_box_badge">
-    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="244" height="82">
+    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="180" height="60">
   </a>
 </p>
 

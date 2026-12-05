@@ -1,0 +1,3 @@
+[submodule "tally-calc"]
+	path = tally-calc
+	url = https://github.com/grighakobian/tally-calc.git
